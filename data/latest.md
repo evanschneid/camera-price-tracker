@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-11-28T08:56:38+00:00 UTC
+Checked 2026-11-28T21:00:35+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -36,8 +36,8 @@ Checked 2026-11-28T08:56:38+00:00 UTC
 | Source | Price | Change |
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
-| K&M Camera | nothing matching listed right now (5 results checked) | |
-| Brooklyn Film Camera | [$3,700.00](https://brooklynfilmcamera.com/products/leica-m2-single-stroke-summaron-35mm-f-2-8-clad-cream-leather) | +12.1% |
+| K&M Camera | nothing matching listed right now (4 results checked) | |
+| Brooklyn Film Camera | [$3,700.00](https://brooklynfilmcamera.com/products/leica-m2-single-stroke-summaron-35mm-f-2-8-clad-cream-leather) | — |
 
 ## Contax II
 
@@ -91,7 +91,7 @@ Checked 2026-11-28T08:56:38+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
-| Brooklyn Film Camera | nothing matching listed right now (7 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (8 results checked) | |
 
 ## Pentax K1000
 
