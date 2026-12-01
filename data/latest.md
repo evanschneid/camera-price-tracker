@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-01T03:56:21+00:00 UTC
+Checked 2026-12-01T17:27:29+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -36,7 +36,7 @@ Checked 2026-12-01T03:56:21+00:00 UTC
 | Source | Price | Change |
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
-| K&M Camera | nothing matching listed right now (5 results checked) | |
+| K&M Camera | nothing matching listed right now (6 results checked) | |
 | Brooklyn Film Camera | [$3,700.00](https://brooklynfilmcamera.com/products/leica-m2-single-stroke-summaron-35mm-f-2-8-clad-cream-leather) | — |
 
 ## Contax II
@@ -73,7 +73,7 @@ Checked 2026-12-01T03:56:21+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$249.99](https://kmcamera.com/products/usenikfechr-u8) | — |
-| Brooklyn Film Camera | nothing matching listed right now (10 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (9 results checked) | |
 
 ## Canon AE-1
 
@@ -100,4 +100,4 @@ Checked 2026-12-01T03:56:21+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$199.99](https://kmcamera.com/products/usepenk1000chr-u7) | — |
-| Brooklyn Film Camera | [$360.00](https://brooklynfilmcamera.com/products/pentax-k1000) | — |
+| Brooklyn Film Camera | [$370.00](https://brooklynfilmcamera.com/products/pentax-k1000) | +2.8% |
