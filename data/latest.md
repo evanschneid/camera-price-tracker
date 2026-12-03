@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-02T22:47:37+00:00 UTC
+Checked 2026-12-03T15:55:37+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -100,4 +100,4 @@ Checked 2026-12-02T22:47:37+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$199.99](https://kmcamera.com/products/usepenk1000chr-u7) | — |
-| Brooklyn Film Camera | [$360.00](https://brooklynfilmcamera.com/products/pentax-k1000) | -2.7% |
+| Brooklyn Film Camera | [$360.00](https://brooklynfilmcamera.com/products/pentax-k1000) | — |
