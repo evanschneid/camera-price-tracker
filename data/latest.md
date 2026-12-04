@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-04T02:02:03+00:00 UTC
+Checked 2026-12-04T21:30:55+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -46,7 +46,7 @@ Checked 2026-12-04T02:02:03+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
-| Brooklyn Film Camera | nothing matching listed right now (7 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (8 results checked) | |
 
 ## Olympus OM-2
 
@@ -55,7 +55,7 @@ Checked 2026-12-04T02:02:03+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
-| Brooklyn Film Camera | nothing matching listed right now (9 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (10 results checked) | |
 
 ## Nikon FE2
 
