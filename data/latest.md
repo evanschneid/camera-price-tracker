@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-15T10:52:29+00:00 UTC
+Checked 2026-12-15T20:22:59+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -8,16 +8,16 @@ Checked 2026-12-15T10:52:29+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$3,299.99](https://kmcamera.com/products/useleim6ranchr-u9) | — |
-| Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (5 results checked) | |
 
 ## Olympus OM-1
 
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$189.99](https://kmcamera.com/products/useolyom1chr-u9) | — |
 | Brooklyn Film Camera | nothing matching listed right now (7 results checked) | |
 
@@ -26,16 +26,16 @@ Checked 2026-12-15T10:52:29+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$1,599.99](https://kmcamera.com/products/useleim3dschr-u8) | — |
-| Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (5 results checked) | |
 
 ## Leica M2
 
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
 | Brooklyn Film Camera | [$3,700.00](https://brooklynfilmcamera.com/products/leica-m2-single-stroke-summaron-35mm-f-2-8-clad-cream-leather) | — |
 
@@ -44,7 +44,7 @@ Checked 2026-12-15T10:52:29+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
 | Brooklyn Film Camera | nothing matching listed right now (6 results checked) | |
 
@@ -53,7 +53,7 @@ Checked 2026-12-15T10:52:29+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$269.99](https://kmcamera.com/products/useolyom2chrm-u9) | — |
 | Brooklyn Film Camera | nothing matching listed right now (7 results checked) | |
 
@@ -62,7 +62,7 @@ Checked 2026-12-15T10:52:29+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
 | Brooklyn Film Camera | [$885.00](https://brooklynfilmcamera.com/products/nikon-fe2) | — |
 
@@ -71,7 +71,7 @@ Checked 2026-12-15T10:52:29+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$249.99](https://kmcamera.com/products/usenikfechr-u8) | — |
 | Brooklyn Film Camera | nothing matching listed right now (7 results checked) | |
 
@@ -80,16 +80,16 @@ Checked 2026-12-15T10:52:29+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chr-u7) | — |
-| Brooklyn Film Camera | [$340.00](https://brooklynfilmcamera.com/products/canon-ae-1-body-black) | -9.3% |
+| Brooklyn Film Camera | [$340.00](https://brooklynfilmcamera.com/products/canon-ae-1-body-black) | — |
 
 ## Minolta SRT
 
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$149.95](https://kmcamera.com/products/useminsrt200-uvg) | — |
 | Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
 
@@ -98,6 +98,6 @@ Checked 2026-12-15T10:52:29+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$199.99](https://kmcamera.com/products/usepenk1000chr-u7) | — |
-| Brooklyn Film Camera | [$360.00](https://brooklynfilmcamera.com/products/pentax-k1000) | — |
+| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
