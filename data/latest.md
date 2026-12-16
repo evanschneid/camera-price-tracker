@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-16T12:29:12+00:00 UTC
+Checked 2026-12-16T21:48:39+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -46,7 +46,7 @@ Checked 2026-12-16T12:29:12+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
-| Brooklyn Film Camera | nothing matching listed right now (7 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (6 results checked) | |
 
 ## Olympus OM-2
 
@@ -81,8 +81,8 @@ Checked 2026-12-16T12:29:12+00:00 UTC
 | Source | Price | Change |
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
-| K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chr-u7) | — |
-| Brooklyn Film Camera | [$340.00](https://brooklynfilmcamera.com/products/canon-ae-1-body-black) | — |
+| K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chrm-u8plus) | — |
+| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
 
 ## Minolta SRT
 
@@ -100,4 +100,4 @@ Checked 2026-12-16T12:29:12+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$199.99](https://kmcamera.com/products/usepenk1000chr-u7) | — |
-| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
+| Brooklyn Film Camera | [$360.00](https://brooklynfilmcamera.com/products/pentax-k1000) | — |
