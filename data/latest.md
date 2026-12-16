@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-15T20:22:59+00:00 UTC
+Checked 2026-12-16T06:38:24+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -19,7 +19,7 @@ Checked 2026-12-15T20:22:59+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$189.99](https://kmcamera.com/products/useolyom1chr-u9) | — |
-| Brooklyn Film Camera | nothing matching listed right now (7 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (5 results checked) | |
 
 ## Leica M3
 
@@ -46,7 +46,7 @@ Checked 2026-12-15T20:22:59+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
-| Brooklyn Film Camera | nothing matching listed right now (6 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (7 results checked) | |
 
 ## Olympus OM-2
 
@@ -55,7 +55,7 @@ Checked 2026-12-15T20:22:59+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$269.99](https://kmcamera.com/products/useolyom2chrm-u9) | — |
-| Brooklyn Film Camera | nothing matching listed right now (7 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (5 results checked) | |
 
 ## Nikon FE2
 
@@ -81,7 +81,7 @@ Checked 2026-12-15T20:22:59+00:00 UTC
 | Source | Price | Change |
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
-| K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chr-u7) | — |
+| K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chrm-u8plus) | — |
 | Brooklyn Film Camera | [$340.00](https://brooklynfilmcamera.com/products/canon-ae-1-body-black) | — |
 
 ## Minolta SRT
@@ -91,7 +91,7 @@ Checked 2026-12-15T20:22:59+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$149.95](https://kmcamera.com/products/useminsrt200-uvg) | — |
-| Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (5 results checked) | |
 
 ## Pentax K1000
 
