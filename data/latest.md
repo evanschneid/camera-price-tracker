@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-22T19:56:28+00:00 UTC
+Checked 2026-12-23T07:19:24+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -28,7 +28,7 @@ Checked 2026-12-22T19:56:28+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$1,599.99](https://kmcamera.com/products/useleim3dschr-u8) | — |
-| Brooklyn Film Camera | nothing matching listed right now (5 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
 
 ## Leica M2
 
@@ -46,7 +46,7 @@ Checked 2026-12-22T19:56:28+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
-| Brooklyn Film Camera | nothing matching listed right now (7 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (6 results checked) | |
 
 ## Olympus OM-2
 
@@ -91,7 +91,7 @@ Checked 2026-12-22T19:56:28+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$149.95](https://kmcamera.com/products/useminsrt200-uvg) | — |
-| Brooklyn Film Camera | nothing matching listed right now (0 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (1 results checked) | |
 
 ## Pentax K1000
 
