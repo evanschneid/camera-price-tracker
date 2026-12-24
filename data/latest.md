@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-23T19:37:41+00:00 UTC
+Checked 2026-12-24T07:29:13+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -82,7 +82,7 @@ Checked 2026-12-23T19:37:41+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chrm-u8plus) | — |
-| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (1 results checked) | |
 
 ## Minolta SRT
 
@@ -91,7 +91,7 @@ Checked 2026-12-23T19:37:41+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$149.95](https://kmcamera.com/products/useminsrt200-uvg) | — |
-| Brooklyn Film Camera | nothing matching listed right now (1 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
 
 ## Pentax K1000
 
