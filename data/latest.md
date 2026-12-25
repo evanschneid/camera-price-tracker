@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-24T19:34:00+00:00 UTC
+Checked 2026-12-25T07:43:17+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -19,7 +19,7 @@ Checked 2026-12-24T19:34:00+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$189.99](https://kmcamera.com/products/useolyom1chr-u9) | — |
-| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (3 results checked) | |
 
 ## Leica M3
 
@@ -46,7 +46,7 @@ Checked 2026-12-24T19:34:00+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
-| Brooklyn Film Camera | nothing matching listed right now (6 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (5 results checked) | |
 
 ## Olympus OM-2
 
@@ -55,7 +55,7 @@ Checked 2026-12-24T19:34:00+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$269.99](https://kmcamera.com/products/useolyom2chrm-u9) | — |
-| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (3 results checked) | |
 
 ## Nikon FE2
 
@@ -82,7 +82,7 @@ Checked 2026-12-24T19:34:00+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chrm-u8plus) | — |
-| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
+| Brooklyn Film Camera | [$375.00](https://brooklynfilmcamera.com/products/canon-ae-2) | +10.3% |
 
 ## Minolta SRT
 
