@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-25T07:43:17+00:00 UTC
+Checked 2026-12-25T19:21:44+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -8,7 +8,7 @@ Checked 2026-12-25T07:43:17+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ HTTP 403 | |
+| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
 | K&M Camera | [$3,299.99](https://kmcamera.com/products/useleim6ranchr-u9) | — |
 | Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
 
@@ -82,7 +82,7 @@ Checked 2026-12-25T07:43:17+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chrm-u8plus) | — |
-| Brooklyn Film Camera | [$375.00](https://brooklynfilmcamera.com/products/canon-ae-2) | +10.3% |
+| Brooklyn Film Camera | [$375.00](https://brooklynfilmcamera.com/products/canon-ae-2) | — |
 
 ## Minolta SRT
 
