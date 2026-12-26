@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-25T19:21:44+00:00 UTC
+Checked 2026-12-26T07:20:50+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -8,7 +8,7 @@ Checked 2026-12-25T19:21:44+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
+| eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$3,299.99](https://kmcamera.com/products/useleim6ranchr-u9) | — |
 | Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
 
