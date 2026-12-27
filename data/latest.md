@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-27T07:20:11+00:00 UTC
+Checked 2026-12-27T18:29:59+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -64,7 +64,7 @@ Checked 2026-12-27T07:20:11+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
-| Brooklyn Film Camera | nothing matching listed right now (3 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
 
 ## Nikon FE
 
