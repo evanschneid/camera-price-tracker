@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-26T18:10:25+00:00 UTC
+Checked 2026-12-27T07:20:11+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -91,7 +91,7 @@ Checked 2026-12-26T18:10:25+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$149.95](https://kmcamera.com/products/useminsrt200-uvg) | — |
-| Brooklyn Film Camera | nothing matching listed right now (3 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
 
 ## Pentax K1000
 
