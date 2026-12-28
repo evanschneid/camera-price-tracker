@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-27T18:29:59+00:00 UTC
+Checked 2026-12-28T08:15:52+00:00 UTC
 
 
 ## Leica M6 Classic
