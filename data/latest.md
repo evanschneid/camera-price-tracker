@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-28T23:25:06+00:00 UTC
+Checked 2026-12-29T08:24:11+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -35,7 +35,7 @@ Checked 2026-12-28T23:25:06+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
+| eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
 | Brooklyn Film Camera | [$3,700.00](https://brooklynfilmcamera.com/products/leica-m2-single-stroke-summaron-35mm-f-2-8-clad-cream-leather) | — |
 
@@ -82,7 +82,7 @@ Checked 2026-12-28T23:25:06+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chrm-u8plus) | — |
-| Brooklyn Film Camera | [$375.00](https://brooklynfilmcamera.com/products/canon-ae-2) | — |
+| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
 
 ## Minolta SRT
 
