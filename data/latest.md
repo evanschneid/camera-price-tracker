@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-30T07:58:51+00:00 UTC
+Checked 2026-12-30T20:17:52+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -19,7 +19,7 @@ Checked 2026-12-30T07:58:51+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$189.99](https://kmcamera.com/products/useolyom1chr-u9) | — |
-| Brooklyn Film Camera | nothing matching listed right now (1 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (3 results checked) | |
 
 ## Leica M3
 
@@ -55,7 +55,7 @@ Checked 2026-12-30T07:58:51+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$269.99](https://kmcamera.com/products/useolyom2chrm-u9) | — |
-| Brooklyn Film Camera | nothing matching listed right now (1 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (3 results checked) | |
 
 ## Nikon FE2
 
@@ -63,7 +63,7 @@ Checked 2026-12-30T07:58:51+00:00 UTC
 | Source | Price | Change |
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
-| K&M Camera | nothing matching listed right now (10 results checked) | |
+| K&M Camera | [$449.99](https://kmcamera.com/products/usenikfe2blk-u9) | +28.6% |
 | Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
 
 ## Nikon FE
@@ -81,7 +81,7 @@ Checked 2026-12-30T07:58:51+00:00 UTC
 | Source | Price | Change |
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
-| K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chr-u7) | — |
+| K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chrm-u8plus) | — |
 | Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
 
 ## Minolta SRT
@@ -89,9 +89,9 @@ Checked 2026-12-30T07:58:51+00:00 UTC
 
 | Source | Price | Change |
 |---|---|---|
-| eBay (used) | ⚠️ no eBay listings found (blocked or page layout changed) | |
+| eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$149.95](https://kmcamera.com/products/useminsrt200-uvg) | — |
-| Brooklyn Film Camera | nothing matching listed right now (1 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
 
 ## Pentax K1000
 
