@@ -1,6 +1,6 @@
 # Latest prices
 
-Checked 2026-12-31T20:35:08+00:00 UTC
+Checked 2027-01-01T08:29:14+00:00 UTC
 
 
 ## Leica M6 Classic
@@ -9,7 +9,7 @@ Checked 2026-12-31T20:35:08+00:00 UTC
 | Source | Price | Change |
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
-| K&M Camera | [$3,999.95](https://kmcamera.com/products/used-leica-m6-classic-chrome-body-used-like-new) | +21.2% |
+| K&M Camera | [$3,999.95](https://kmcamera.com/products/used-leica-m6-classic-chrome-body-used-like-new) | — |
 | Brooklyn Film Camera | nothing matching listed right now (5 results checked) | |
 
 ## Olympus OM-1
@@ -19,7 +19,7 @@ Checked 2026-12-31T20:35:08+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | nothing matching listed right now (10 results checked) | |
-| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (3 results checked) | |
 
 ## Leica M3
 
@@ -55,7 +55,7 @@ Checked 2026-12-31T20:35:08+00:00 UTC
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
 | K&M Camera | [$269.99](https://kmcamera.com/products/useolyom2chrm-u9) | — |
-| Brooklyn Film Camera | nothing matching listed right now (2 results checked) | |
+| Brooklyn Film Camera | nothing matching listed right now (3 results checked) | |
 
 ## Nikon FE2
 
@@ -81,7 +81,7 @@ Checked 2026-12-31T20:35:08+00:00 UTC
 | Source | Price | Change |
 |---|---|---|
 | eBay (used) | ⚠️ HTTP 403 | |
-| K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chrm-u8plus) | — |
+| K&M Camera | [$199.99](https://kmcamera.com/products/usecanae1chr-u7) | — |
 | Brooklyn Film Camera | nothing matching listed right now (4 results checked) | |
 
 ## Minolta SRT
